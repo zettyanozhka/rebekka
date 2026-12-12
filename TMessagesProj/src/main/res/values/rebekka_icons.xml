@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="RebekkaIconInk" translatable="false">Ink</string>
+    <string name="RebekkaIconPaper" translatable="false">Paper</string>
+    <string name="RebekkaIconCobalt" translatable="false">Cobalt</string>
+    <string name="RebekkaIconSignal" translatable="false">Signal</string>
+    <string name="RebekkaIconAcid" translatable="false">Acid</string>
+    <string name="RebekkaIconLilac" translatable="false">Lilac</string>
+    <string name="RebekkaIconRose" translatable="false">Rose</string>
+    <string name="RebekkaIconTangerine" translatable="false">Tangerine</string>
+    <string name="RebekkaIconLagoon" translatable="false">Lagoon</string>
+    <string name="RebekkaIconWine" translatable="false">Wine</string>
+    <string name="RebekkaIconAurora" translatable="false">Aurora</string>
+    <string name="RebekkaIconSunset" translatable="false">Sunset</string>
+    <string name="RebekkaIconChrome" translatable="false">Chrome</string>
+    <string name="RebekkaIconGlass" translatable="false">Glass</string>
+    <string name="RebekkaIconClay" translatable="false">Clay</string>
+    <string name="RebekkaIconCandy" translatable="false">Candy</string>
+    <string name="RebekkaIconKeyline" translatable="false">Keyline</string>
+    <string name="RebekkaIconSplit" translatable="false">Split</string>
+    <string name="RebekkaIconOffset" translatable="false">Offset</string>
+    <string name="RebekkaIconMedallion" translatable="false">Medallion</string>
+</resources>

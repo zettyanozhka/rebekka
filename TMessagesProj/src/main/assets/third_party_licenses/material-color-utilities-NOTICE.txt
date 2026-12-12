@@ -1,0 +1,12 @@
+Material Color Utilities
+Copyright Google LLC. Licensed under Apache License 2.0; see material-color-utilities-LICENSE.txt.
+
+Source: https://github.com/material-foundation/material-color-utilities
+Pinned upstream commit: bd811e4ca2ab94c4ce3cadc89c19b1820b9704b3
+
+Vendored files: java/hct/{Cam16,Hct,HctSolver,ViewingConditions}.java,
+java/palettes/TonalPalette.java, java/utils/{ColorUtils,MathUtils}.java.
+Only package/import paths were relocated to org.telegram.messenger.rebekka.color.
+
+Rebekka's role assignment uses normal-contrast Material 3 Tonal Spot (2021)
+tones matching the approved prototype. No network library or telemetry is included.
